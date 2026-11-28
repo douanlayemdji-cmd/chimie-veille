@@ -1,40 +1,47 @@
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
-veille chimie
+name: Veille chimie
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Envoyer une notification de test"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Collecter les actualités et notifier
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TEST_NOTIF: ${{ inputs.test }}
+        run: |
+          OWNER="${GITHUB_REPOSITORY_OWNER,,}"
+          REPO="${GITHUB_REPOSITORY#*/}"
+          export APP_URL="https://${OWNER}.github.io/${REPO}/"
+          node scripts/collect.mjs
+      - name: Enregistrer les nouveautés
+        run: |
+          git config user.name "veille-chimie"
+          git config user.email "veille-chimie@users.noreply.github.com"
+          git add docs
+          if git diff --cached --quiet; then
+            echo "Rien à enregistrer"
+          else
+            git commit -m "Mise à jour des actualités"
+            git push
+          fi
