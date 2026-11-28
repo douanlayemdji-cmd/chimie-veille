@@ -1,1 +1,228 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chimie du jour</title>
+<meta name="description" content="Actualités de la chimie, du Cameroun et du monde entier.">
+<meta name="theme-color" content="#0b4a52">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Chimie">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #eef3f4; --surface: #ffffff; --fg: #11262d; --muted: #55707a; --line: #d3dee1;
+  --accent: #0b6b72; --head: #0b4a52; --head-fg: #ffffff;
+  --s-cameroun: #1f7a45; --s-francophone: #1f5fa8; --s-monde: #5b3fb0;
+  --new-bg: #fff1c2; --new-fg: #5b4300; --bad: #b3261e; --good: #1f7a45;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1a1f; --surface: #14262d; --fg: #e5f0f2; --muted: #93aab2; --line: #264049;
+    --accent: #5cc8cf; --head: #0b2f35;
+    --s-cameroun: #66d194; --s-francophone: #7db4f2; --s-monde: #b6a2f5;
+    --new-bg: #3a2f0c; --new-fg: #f3dc9a; --bad: #ff8a80; --good: #66d194;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font); font-size: 16px; line-height: 1.5; }
+header.top { background: var(--head); color: var(--head-fg); padding: calc(env(safe-area-inset-top, 0px) + 16px) max(16px, env(safe-area-inset-left, 0px)) 16px max(16px, env(safe-area-inset-right, 0px)); }
+.top-in { max-width: 760px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { margin: 0; font-size: 1.5rem; line-height: 1.15; font-weight: 700; letter-spacing: -.01em; }
+.sub { font-size: .82rem; opacity: .8; margin-top: 2px; }
+#refresh { font: inherit; font-size: .88rem; border: 1px solid rgba(255,255,255,.5); color: var(--head-fg); background: transparent; padding: 8px 14px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+main { max-width: 760px; margin: 0 auto; padding: 16px max(16px, env(safe-area-inset-left, 0px)) calc(env(safe-area-inset-bottom, 0px) + 40px) max(16px, env(safe-area-inset-right, 0px)); }
+.banner { background: var(--new-bg); color: var(--new-fg); padding: 10px 14px; border-radius: 8px; margin-bottom: 14px; font-size: .92rem; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.chip { font: inherit; font-size: .9rem; padding: 7px 13px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+input[type="search"] { width: 100%; font: inherit; font-size: 16px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--fg); margin-bottom: 14px; }
+.chip:focus-visible, #refresh:focus-visible, input:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px; display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 12px; }
+.tile { width: 52px; height: 52px; border: 2px solid var(--sc); color: var(--sc); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-family: var(--mono); font-weight: 700; font-size: 1rem; }
+.tile.long { font-size: .78rem; }
+.meta { display: flex; flex-wrap: wrap; gap: 2px 10px; font-size: .78rem; color: var(--muted); align-items: baseline; margin-bottom: 3px; }
+.scope { color: var(--sc); font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: .7rem; }
+.badge-new { background: var(--new-bg); color: var(--new-fg); font-weight: 700; font-size: .7rem; padding: 1px 7px; border-radius: 999px; }
+.card h2 { margin: 0 0 5px; font-size: 1.04rem; line-height: 1.3; font-weight: 600; text-wrap: balance; }
+.card h2 a { color: inherit; text-decoration: none; }
+.card h2 a:active, .card h2 a:hover { text-decoration: underline; }
+.card p { margin: 0; font-size: .94rem; color: var(--fg); overflow-wrap: anywhere; }
+.card .tr { display: inline-block; margin-top: 8px; font-size: .85rem; color: var(--accent); }
+.empty { text-align: center; color: var(--muted); padding: 28px 0; }
+details { margin-top: 22px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: .92rem; }
+summary { cursor: pointer; font-weight: 600; }
+details ul, details ol.steps { margin: 10px 0 0; padding-left: 20px; display: block; }
+details li { margin: 4px 0; }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 8px; background: var(--muted); }
+.dot.ok { background: var(--good); } .dot.bad { background: var(--bad); }
+.small { color: var(--muted); font-size: .82rem; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <div>
+      <h1>Chimie du jour</h1>
+      <div class="sub" id="updated">Chargement…</div>
+    </div>
+    <button id="refresh" type="button">Actualiser</button>
+  </div>
+</header>
+<main>
+  <div id="banner" class="banner" hidden></div>
+  <div class="row" id="filters" role="group" aria-label="Filtrer par origine"></div>
+  <input type="search" id="q" placeholder="Rechercher (batterie, CO₂, catalyseur…)" aria-label="Rechercher">
+  <ol id="list"></ol>
 
+  <details id="src-box">
+    <summary>Sources suivies</summary>
+    <ul id="sources"></ul>
+    <p class="small">Un point rouge signifie que le site n'a pas répondu à la dernière vérification. Les sources se modifient dans le fichier sources.json du dépôt.</p>
+  </details>
+  <details>
+    <summary>Recevoir les notifications sur iPhone</summary>
+    <ol class="steps">
+      <li>Installez l'application gratuite <b>ntfy</b> depuis l'App Store.</li>
+      <li>Appuyez sur « + », puis saisissez le nom de sujet secret indiqué dans votre guide d'installation.</li>
+      <li>Autorisez les notifications quand l'iPhone le demande.</li>
+      <li>Chaque nouvelle actualité arrive alors comme une notification ; un appui ouvre l'article.</li>
+    </ol>
+  </details>
+</main>
+
+<script>
+(function () {
+  var SCOPES = { cameroun: "Cameroun", francophone: "Francophone", monde: "Monde" };
+  var MONTHS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
+  var data = null, scope = "all", query = "", prevVisit = null;
+
+  function el(tag, props, kids) {
+    var n = document.createElement(tag);
+    if (props) for (var k in props) {
+      if (k === "text") n.textContent = props[k];
+      else if (k === "class") n.className = props[k];
+      else n.setAttribute(k, props[k]);
+    }
+    (kids || []).forEach(function (c) { if (c) n.appendChild(c); });
+    return n;
+  }
+  function norm(s) { return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
+  function ago(iso) {
+    var t = new Date(iso).getTime(), m = Math.round((Date.now() - t) / 60000);
+    if (m < 1) return "à l'instant";
+    if (m < 60) return "il y a " + m + " min";
+    var h = Math.round(m / 60);
+    if (h < 24) return "il y a " + h + " h";
+    var d = Math.round(h / 24);
+    if (d < 7) return "il y a " + d + " j";
+    var x = new Date(t);
+    return x.getDate() + " " + MONTHS[x.getMonth()];
+  }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+  function isNew(it) {
+    if (!prevVisit || it.seed) return false;
+    return (it.firstSeen || it.date) > prevVisit;
+  }
+
+  function renderFilters() {
+    var box = document.getElementById("filters");
+    box.textContent = "";
+    var counts = { all: data.items.length };
+    data.items.forEach(function (i) { counts[i.scope] = (counts[i.scope] || 0) + 1; });
+    [["all", "Tout"]].concat(Object.keys(SCOPES).map(function (k) { return [k, SCOPES[k]]; })).forEach(function (p) {
+      var b = el("button", { "class": "chip", type: "button", "aria-pressed": String(scope === p[0]), text: p[1] + " · " + (counts[p[0]] || 0) });
+      b.addEventListener("click", function () { scope = p[0]; renderFilters(); renderList(); });
+      box.appendChild(b);
+    });
+  }
+
+  function card(it) {
+    var li = el("li", { "class": "card" });
+    li.style.setProperty("--sc", "var(--s-" + it.scope + ")");
+    li.appendChild(el("div", { "class": "tile" + ((it.short || "").length > 2 ? " long" : ""), "aria-hidden": "true", text: it.short || "?" }));
+    var body = el("div", { style: "min-width:0" });
+    var meta = el("div", { "class": "meta" }, [
+      el("span", { "class": "scope", text: SCOPES[it.scope] || it.scope }),
+      el("span", { text: it.source }),
+      el("span", { text: ago(it.date) }),
+      it.lang === "en" ? el("span", { text: "EN" }) : null,
+      isNew(it) ? el("span", { "class": "badge-new", text: "Nouveau" }) : null
+    ]);
+    body.appendChild(meta);
+    var h = el("h2");
+    if (/^https?:\/\//.test(it.url)) h.appendChild(el("a", { href: it.url, target: "_blank", rel: "noopener noreferrer", text: it.title }));
+    else h.textContent = it.title;
+    body.appendChild(h);
+    if (it.summary) body.appendChild(el("p", { text: it.summary }));
+    if (it.lang === "en" && /^https?:\/\//.test(it.url)) {
+      body.appendChild(el("a", {
+        "class": "tr", target: "_blank", rel: "noopener noreferrer",
+        href: "https://translate.google.com/translate?sl=auto&tl=fr&u=" + encodeURIComponent(it.url),
+        text: "Lire en français (traduction automatique)"
+      }));
+    }
+    li.appendChild(body);
+    return li;
+  }
+
+  function renderList() {
+    var list = document.getElementById("list");
+    list.textContent = "";
+    var q = norm(query.trim());
+    var items = data.items.filter(function (i) {
+      if (scope !== "all" && i.scope !== scope) return false;
+      return !q || norm(i.title + " " + (i.summary || "")).indexOf(q) !== -1;
+    });
+    if (!items.length) { list.appendChild(el("li", { "class": "empty", text: "Aucune actualité pour ce filtre." })); return; }
+    items.forEach(function (i) { list.appendChild(card(i)); });
+  }
+
+  function renderSources() {
+    var ul = document.getElementById("sources");
+    ul.textContent = "";
+    (data.sources || []).forEach(function (s) {
+      var cls = s.ok === true ? "ok" : s.ok === false ? "bad" : "";
+      var txt = s.name + " (" + (SCOPES[s.scope] || s.scope) + ")" + (s.ok === null ? " · pas encore vérifiée" : s.ok ? "" : " · " + (s.error || "sans réponse"));
+      ul.appendChild(el("li", null, [el("span", { "class": "dot " + cls }), document.createTextNode(txt)]));
+    });
+  }
+
+  function render() {
+    document.getElementById("updated").textContent = "Mis à jour " + ago(data.updated);
+    var n = data.items.filter(isNew).length, b = document.getElementById("banner");
+    if (n) { b.hidden = false; b.textContent = n + (n > 1 ? " nouveautés" : " nouveauté") + " depuis votre dernière visite."; } else b.hidden = true;
+    renderFilters(); renderList(); renderSources();
+  }
+
+  function load(first) {
+    var btn = document.getElementById("refresh");
+    btn.disabled = true;
+    return fetch("data/news.json?t=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (d) { data = d; render(); })
+      .catch(function () {
+        if (!data) document.getElementById("updated").textContent = "Pas encore d'actualités : lancez la première exécution dans GitHub (onglet Actions), puis rouvrez cette page.";
+      })
+      .then(function () { btn.disabled = false; });
+  }
+
+  document.getElementById("refresh").addEventListener("click", function () { load(false); });
+  document.getElementById("q").addEventListener("input", function (e) { query = e.target.value; if (data) renderList(); });
+  document.addEventListener("visibilitychange", function () { if (document.visibilityState === "visible" && data) load(false); });
+
+  prevVisit = store("cv:last");
+  load(true).then(function () { store("cv:last", new Date().toISOString()); });
+
+})();
+</script>
+</body>
+</html>
