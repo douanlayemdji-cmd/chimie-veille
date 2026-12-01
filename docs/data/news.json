@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:41:39.451Z",
+ "updated": "2026-12-01T08:05:47.752Z",
  "meta": {
   "bootstrapped": true
  },
@@ -43,7 +43,7 @@
    "scope": "francophone",
    "lang": "fr",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "cnrs",
@@ -77,6 +77,97 @@
    "firstSeen": "2026-12-01T03:28:40.227Z"
   },
   {
+   "id": "ad8ad846ec25153f",
+   "title": "A new portable technology for faster detection of respiratory viruses",
+   "summary": "Rapid, reliable detection of respiratory viruses is essential for controlling infectious diseases and responding to future outbreaks. Polymerase chain reaction (PCR) is widely recognized as a reliable method for identifying viruses, but conventional PCR systems often require bulky equipment…",
+   "url": "https://phys.org/news/2026-11-portable-technology-faster-respiratory-viruses.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-12-01T01:20:02.000Z",
+   "firstSeen": "2026-12-01T08:05:47.752Z"
+  },
+  {
+   "id": "ab1756b786aaf57e",
+   "title": "Raman-guided cell sorting uncovers hidden phosphorus hoarders in wastewater",
+   "summary": "Researchers have developed a label-free method to isolate and sequence rare, highly active phosphorus-accumulating bacteria from wastewater sludge.",
+   "url": "https://phys.org/news/2026-11-raman-cell-uncovers-hidden-phosphorus.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-11-30T23:20:01.000Z",
+   "firstSeen": "2026-12-01T08:05:47.752Z"
+  },
+  {
+   "id": "6dcd66923abb21b2",
+   "title": "Atmospheric aging unlocks unexpected pathways to particle formation",
+   "summary": "Researchers at Tampere University, the University of Helsinki and CEREA have discovered how atmospheric aging can open up previously unrecognized chemical pathways that make aromatic emissions more likely to form airborne particles. The findings challenge current assumptions about atmospheric…",
+   "url": "https://phys.org/news/2026-11-atmospheric-aging-unexpected-pathways-particle.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-11-30T22:10:01.000Z",
+   "firstSeen": "2026-12-01T08:05:47.752Z"
+  },
+  {
+   "id": "2c496e0db5f8951c",
+   "title": "Methane-eating microbes from Black Sea sediments inspire a lab-grown counterpart",
+   "summary": "For billions of years, sediment in the Black Sea was the primary place on Earth to find a protein inside a single-celled organism with the power to turn polluted air into fuel and plastic. Now, there's a second place: a lab at Penn State.",
+   "url": "https://phys.org/news/2026-11-methane-microbes-black-sea-sediments.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-11-30T21:40:12.000Z",
+   "firstSeen": "2026-12-01T08:05:47.752Z"
+  },
+  {
+   "id": "f4893c5e03addec4",
+   "title": "Highly sensitive optical sensor boosts detection performance by reducing 'dark current'",
+   "summary": "A research team led by Professor Seo-Jin Ko of the Department of Energy Science and Engineering at DGIST, in collaboration with a team led by Professor Han Young Woo of the Department of Chemistry at Korea University and other researchers, has developed a highly sensitive organic photodetector that…",
+   "url": "https://phys.org/news/2026-11-highly-sensitive-optical-sensor-boosts.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-11-30T21:30:02.000Z",
+   "firstSeen": "2026-12-01T08:05:47.752Z"
+  },
+  {
+   "id": "5b6c6e6da92144fb",
+   "title": "Six months in orbit will test whether wood can replace aluminum in satellites",
+   "summary": "Can wood replace aluminium in satellites and thereby help protect the atmosphere? To answer this question, four samples of densified wood were sent to the International Space Station (ISS) over the weekend. They will spend half a year there, braving the vacuum, radiation and extreme temperatures.",
+   "url": "https://phys.org/news/2026-11-months-orbit-wood-aluminum-satellites.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-11-30T20:00:10.000Z",
+   "firstSeen": "2026-12-01T08:05:47.752Z"
+  },
+  {
+   "id": "75de56ac570c5108",
+   "title": "Chirality engineering boosts peptide nanofiber assembly for brain tumor therapy",
+   "summary": "Peptides designed to assemble into nanofibers inside cells show promise for tumor imaging and treatment, but the timing and location of that assembly have remained challenging. Researchers have now shown that simply flipping the peptide's chirality—its molecular handedness—can markedly improve both…",
+   "url": "https://phys.org/news/2026-11-chirality-boosts-peptide-nanofiber-brain.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-11-30T19:50:01.000Z",
+   "firstSeen": "2026-12-01T08:05:47.752Z"
+  },
+  {
    "id": "411b5c3183692d53",
    "title": "Beyond water and DMSO: New synthetic solvents could unlock thousands of previously insoluble drugs",
    "summary": "Many promising drug candidates never make it out of the laboratory simply because they will not dissolve. A research team led by Professor Kosuke Kuroda at Kanazawa University, together with collaborators across Japan, has developed a new family of synthetic solvents—called zwitterionic…",
@@ -90,6 +181,45 @@
    "firstSeen": "2026-11-30T18:53:24.276Z"
   },
   {
+   "id": "e7baecd144b98ba2",
+   "title": "Confined ions flip the effective charge of subnanometer channels, reversing which ions pass more easily",
+   "summary": "Researchers at the University of Science and Technology of China (USTC), part of the Chinese Academy of Sciences, have reported a counter-ion confinement (CIC) effect in subnanometer channels. They demonstrate that CIC-induced charge reversal enables cation-selective transport through positively…",
+   "url": "https://phys.org/news/2026-11-confined-ions-flip-effective-subnanometer.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-11-30T18:20:07.000Z",
+   "firstSeen": "2026-12-01T08:05:47.752Z"
+  },
+  {
+   "id": "d3aa206984a67251",
+   "title": "New material inspired by cell membranes could make bioelectronics faster and more stable",
+   "summary": "The brain communicates through electrical and chemical signals. Measuring these signals can help researchers understand brain activity and eventually develop technologies to monitor or treat neurological conditions. But building electronics that work reliably inside the body is challenging. The…",
+   "url": "https://phys.org/news/2026-11-material-cell-membranes-bioelectronics-faster.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-11-30T16:40:01.000Z",
+   "firstSeen": "2026-12-01T08:05:47.752Z"
+  },
+  {
+   "id": "1d114b7e4f1c258c",
+   "title": "Changing molecular bridges brings 'invisible light' into sharper focus",
+   "summary": "A research team led by Seo-Jin Ko, a professor in the Department of Energy Science and Engineering at DGIST, has developed a new organic semiconductor material that enables precise detection of invisible short-wave infrared (SWIR) light while reducing noise. By modifying the π-bridge structure that…",
+   "url": "https://phys.org/news/2026-11-molecular-bridges-invisible-sharper-focus.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-11-30T15:40:03.000Z",
+   "firstSeen": "2026-12-01T08:05:47.752Z"
+  },
+  {
    "id": "1d304796f6ae97e8",
    "title": "How does the nose recognize walnuts? Turns out there's a specific olfactory receptor code for that",
    "summary": "With global consumption projected to exceed 2.6 million metric tons (2.9 million short tons) in 2024, walnuts are among the most popular nuts—and not just during the Christmas season. Whether as a snack or as an ingredient in baked goods and confectionery, they are prized above all for their…",
@@ -101,6 +231,32 @@
    "lang": "en",
    "date": "2026-11-30T15:00:11.000Z",
    "firstSeen": "2026-11-30T15:35:33.975Z"
+  },
+  {
+   "id": "6c2077a57114194b",
+   "title": "Hydrothermal vent minerals may offer a source of cyanide for prebiotic chemistry",
+   "summary": "In several origin-of-life theories, hydrogen cyanide (HCN) is considered a central molecule. Although toxic to most complex organisms today, HCN can serve as a starting material in prebiotic reaction pathways that lead to amino acids, nucleobases and other compounds relevant to life's origins…",
+   "url": "https://phys.org/news/2026-11-hydrothermal-vent-minerals-source-cyanide.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-11-30T14:40:08.000Z",
+   "firstSeen": "2026-12-01T08:05:47.752Z"
+  },
+  {
+   "id": "06e5afe86d3fc173",
+   "title": "New biohybrid wire combines the electrical conductivity properties of living tissue and polymers",
+   "summary": "Squid are widely used in neuroscience research because their giant nerve fibers are visible to the naked eye. Researchers at University of Tsukuba have developed a biohybrid conductive wire combining squid axons with the conductive polymer polypyrrole. The electrical conductivity of the resulting…",
+   "url": "https://phys.org/news/2026-11-biohybrid-wire-combines-electrical-properties.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-11-30T13:40:06.000Z",
+   "firstSeen": "2026-12-01T08:05:47.752Z"
   },
   {
    "id": "b0908fa442bbd32a",
@@ -129,10 +285,10 @@
    "firstSeen": "2026-11-30T10:08:05.282Z"
   },
   {
-   "id": "6060b9dce80b8593",
-   "title": "Sustainable organofluorine challenges require teamwork",
-   "summary": "Nature Chemistry, Published online: 30 November 2026; doi:10.1038/s41557-026-02319-y Organofluorine molecules play critical roles in a wide range of applications, but there are concerns about the environmental harm that some cause. Shira Joudan, Christine Le and Cora Young describe their efforts to…",
-   "url": "https://www.nature.com/articles/s41557-026-02319-y",
+   "id": "8ba490e41fee5095",
+   "title": "Carbazole the hydrocarbon impostor",
+   "summary": "Nature Chemistry, Published online: 30 November 2026; doi:10.1038/s41557-026-02294-4 Weibin Xie and Ryosuke Matsubara trace carbazole’s journey from a hydrocarbon-like curiosity in nineteenth-century coal tar to a versatile platform for modern photochemistry.",
+   "url": "https://www.nature.com/articles/s41557-026-02294-4",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -142,10 +298,10 @@
    "firstSeen": "2026-11-30T17:54:35.557Z"
   },
   {
-   "id": "8ba490e41fee5095",
-   "title": "Carbazole the hydrocarbon impostor",
-   "summary": "Nature Chemistry, Published online: 30 November 2026; doi:10.1038/s41557-026-02294-4 Weibin Xie and Ryosuke Matsubara trace carbazole’s journey from a hydrocarbon-like curiosity in nineteenth-century coal tar to a versatile platform for modern photochemistry.",
-   "url": "https://www.nature.com/articles/s41557-026-02294-4",
+   "id": "6060b9dce80b8593",
+   "title": "Sustainable organofluorine challenges require teamwork",
+   "summary": "Nature Chemistry, Published online: 30 November 2026; doi:10.1038/s41557-026-02319-y Organofluorine molecules play critical roles in a wide range of applications, but there are concerns about the environmental harm that some cause. Shira Joudan, Christine Le and Cora Young describe their efforts to…",
+   "url": "https://www.nature.com/articles/s41557-026-02319-y",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -192,6 +348,19 @@
    "lang": "fr",
    "date": "2026-11-28T20:03:45.000Z",
    "firstSeen": "2026-11-28T20:37:15.372Z"
+  },
+  {
+   "id": "6adc1a92e5a3ddf0",
+   "title": "Plant-inspired adhesive joins tiny blood vessels without stitches",
+   "summary": "Sewing together a blood vessel just a millimeter wide is delicate work. The connection must withstand each pulse while limiting damage to the vessel's inner lining. A new adhesive inspired by plant roots offers another approach. In rats, it cut the average joining time from about 39 minutes to less…",
+   "url": "https://phys.org/news/2026-11-adhesive-tiny-blood-vessels.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-11-28T17:00:01.000Z",
+   "firstSeen": "2026-12-01T08:05:47.752Z"
   },
   {
    "id": "1b80e922791cfe6a",
@@ -246,6 +415,19 @@
    "firstSeen": "2026-11-28T07:21:07.000Z"
   },
   {
+   "id": "42707007da2ae03f",
+   "title": "Battery-free implant harvests ultrasound energy and glows to reveal its condition",
+   "summary": "Implantable bioelectronics enable health care professionals to continuously monitor patients' physiological conditions, deliver targeted treatments and support recovery. However, once implanted, these devices are difficult to inspect directly, and damage or degradation may go undetected until…",
+   "url": "https://phys.org/news/2026-11-battery-free-implant-harvests-ultrasound.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-11-27T23:00:04.000Z",
+   "firstSeen": "2026-12-01T08:05:47.752Z"
+  },
+  {
    "id": "c21920b85122a42f",
    "title": "Les restes de cette étoile brillent dans notre ciel depuis le XVIIe siècle : le télescope James-Webb y retrouve des indices sur ses dernières heures",
    "summary": "Nous sommes des poussières d'étoiles, aimait à rappeler l'astrophysicien Hubert Reeves. Mais comment ces poussières, dont sont issus les matériaux des planètes rocheuses et certains des éléments constitutifs du vivant, ont-elles vu le jour ? En plongeant au cœur des vestiges d'une étoile massive...",
@@ -257,6 +439,19 @@
    "lang": "fr",
    "date": "2026-11-27T16:13:47.000Z",
    "firstSeen": "2026-11-28T07:21:07.000Z"
+  },
+  {
+   "id": "406dbd828e1a167f",
+   "title": "Raman spectroscopy meets the sugar shack",
+   "summary": "Tasting 250 maple syrup samples a day for six months can tire the palate of even the best-trained taster. But that's the job of the inspectors who sample about half of the 400,000 barrels graded every year by the Producteurs et productrices acéricoles du Québec (PPAQ). This step, however, slows…",
+   "url": "https://phys.org/news/2026-11-raman-spectroscopy-sugar-shack.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-11-27T15:20:02.000Z",
+   "firstSeen": "2026-12-01T08:05:47.752Z"
   },
   {
    "id": "daedccaa4e296d40",
@@ -324,10 +519,10 @@
    "firstSeen": "2026-11-28T07:21:07.000Z"
   },
   {
-   "id": "18d45a37908c94ca",
-   "title": "Comprehensive synthesis of K48/K63 ubiquitin pentamers by graph-empowered automation",
-   "summary": "Nature Chemistry, Published online: 26 November 2026; doi:10.1038/s41557-026-02312-5 The combinatorial space of ubiquitin chains hampers their preparation and study. Now, synthetic and computational tools have been developed for comprehensive access to all 56 K48/K63-linked ubiquitin tetramers and…",
-   "url": "https://www.nature.com/articles/s41557-026-02312-5",
+   "id": "397bd47c60a66d32",
+   "title": "The power of O vacancies in electrocatalysis",
+   "summary": "Nature Chemistry, Published online: 26 November 2026; doi:10.1038/s41557-026-02316-1 Non-stoichiometric oxide materials are essential to chemistry, but controlling their synthesis towards a tuneable number of unpaired electrons trapped in the oxygen vacancies remains challenging. Now, a new…",
+   "url": "https://www.nature.com/articles/s41557-026-02316-1",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -350,10 +545,10 @@
    "firstSeen": "2026-11-28T07:21:07.000Z"
   },
   {
-   "id": "397bd47c60a66d32",
-   "title": "The power of O vacancies in electrocatalysis",
-   "summary": "Nature Chemistry, Published online: 26 November 2026; doi:10.1038/s41557-026-02316-1 Non-stoichiometric oxide materials are essential to chemistry, but controlling their synthesis towards a tuneable number of unpaired electrons trapped in the oxygen vacancies remains challenging. Now, a new…",
-   "url": "https://www.nature.com/articles/s41557-026-02316-1",
+   "id": "18d45a37908c94ca",
+   "title": "Comprehensive synthesis of K48/K63 ubiquitin pentamers by graph-empowered automation",
+   "summary": "Nature Chemistry, Published online: 26 November 2026; doi:10.1038/s41557-026-02312-5 The combinatorial space of ubiquitin chains hampers their preparation and study. Now, synthetic and computational tools have been developed for comprehensive access to all 56 K48/K63-linked ubiquitin tetramers and…",
+   "url": "https://www.nature.com/articles/s41557-026-02312-5",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -361,6 +556,19 @@
    "lang": "en",
    "date": "2026-11-26T00:00:00.000Z",
    "firstSeen": "2026-11-28T07:21:07.000Z"
+  },
+  {
+   "id": "14bc7184a56162c6",
+   "title": "Minecraft-like DNA cubes self-assemble into complex 3D nanostructures",
+   "summary": "Associate professor Petr Sulc and his research team have developed a programmable DNA-based building system that could open new possibilities for nanorobots, three-dimensional electronics and next-generation nanotechnology.",
+   "url": "https://phys.org/news/2026-11-minecraft-dna-cubes-complex-3d.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-11-25T22:40:01.000Z",
+   "firstSeen": "2026-12-01T08:05:47.752Z"
   },
   {
    "id": "15c504010e8d8d52",
@@ -374,6 +582,32 @@
    "lang": "en",
    "date": "2026-11-25T22:20:08.000Z",
    "firstSeen": "2026-11-28T07:21:07.000Z"
+  },
+  {
+   "id": "9372406923f95508",
+   "title": "Stabilizing atomically thin metals with sandwich structures: Machine learning expands the search",
+   "summary": "Atomically thin metals, metallenes, are promising materials for catalysis, electronics and energy conversion, but their synthesis has been challenging. Researchers from the University of Jyväskylä have now identified more than 300 stable metallene sandwich structures using machine learning and…",
+   "url": "https://phys.org/news/2026-11-stabilizing-atomically-thin-metals-sandwich.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-11-25T21:40:05.000Z",
+   "firstSeen": "2026-12-01T08:05:47.752Z"
+  },
+  {
+   "id": "c3e72b5c975dfbb6",
+   "title": "New inhibitor restores antibiotic activity against drug-resistant bacteria",
+   "summary": "Researchers from Imperial College London and collaborators have identified a potent small-molecule inhibitor that can restore the activity of the antibiotic ciprofloxacin against methicillin-resistant Staphylococcus aureus (MRSA).",
+   "url": "https://phys.org/news/2026-11-inhibitor-antibiotic-drug-resistant-bacteria.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-11-25T20:40:09.000Z",
+   "firstSeen": "2026-12-01T08:05:47.752Z"
   },
   {
    "id": "14ae6e99663b975a",
@@ -415,6 +649,19 @@
    "firstSeen": "2026-11-28T07:21:07.000Z"
   },
   {
+   "id": "130f59ed3e624023",
+   "title": "New PET tracer cocktail rapidly detects hospital-acquired bacterial infections",
+   "summary": "A novel radiotracer cocktail can accurately identify multiple strains of Pseudomonas aeruginosa—a leading cause of hospital-acquired infections—within hours, according to new research published in The Journal of Nuclear Medicine. By targeting multiple strains of the bacteria, this rapid detection…",
+   "url": "https://phys.org/news/2026-11-pet-tracer-cocktail-rapidly-hospital.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-11-25T13:50:02.000Z",
+   "firstSeen": "2026-12-01T08:05:47.752Z"
+  },
+  {
    "id": "81bc0b81bd2baa49",
    "title": "New measurements suggest surrounding liquids control water layer formation on submerged ice",
    "summary": "The behavior of ice exposed to a vacuum or vapor has been studied extensively, but ice submerged in a liquid is more difficult to study. Temperature changes cause the ice to dissolve or grow, resulting in fluctuating interfaces.",
@@ -439,6 +686,19 @@
    "lang": "en",
    "date": "2026-11-25T01:20:01.000Z",
    "firstSeen": "2026-11-28T07:21:07.000Z"
+  },
+  {
+   "id": "a7992d7fe8a449bf",
+   "title": "Catalysts come alive—electron microscopy reveals the secret dynamic life of nanoparticles",
+   "summary": "University of Nottingham researchers have uncovered hidden nanoscale transformations that could help design cleaner fuels and more efficient catalysts.",
+   "url": "https://phys.org/news/2026-11-catalysts-alive-electron-microscopy-reveals.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-11-25T00:10:01.000Z",
+   "firstSeen": "2026-12-01T08:05:47.752Z"
   },
   {
    "id": "9aaaad9b8eb8b3fc",
@@ -506,10 +766,10 @@
    "firstSeen": "2026-11-28T07:21:07.000Z"
   },
   {
-   "id": "d2de5d00f43c3b7d",
-   "title": "Construction of benzochalcogenaboroles via single-atom editing of boracycles",
-   "summary": "Nature Chemistry, Published online: 24 November 2026; doi:10.1038/s41557-026-02301-8 Skeletal editing can be harnessed to unlock biological activity. Here the reversible interconversion of benzoboretene and a boron–carbon diradical—termed a diradical reservoir process—enables modular access to…",
-   "url": "https://www.nature.com/articles/s41557-026-02301-8",
+   "id": "102ef53d20d52193",
+   "title": "Author Correction: Molecular-docking electrolytes enable high-voltage lithium battery chemistries",
+   "summary": "Nature Chemistry, Published online: 24 November 2026; doi:10.1038/s41557-026-02328-x Author Correction: Molecular-docking electrolytes enable high-voltage lithium battery chemistries",
+   "url": "https://www.nature.com/articles/s41557-026-02328-x",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -519,10 +779,10 @@
    "firstSeen": "2026-11-28T07:21:07.000Z"
   },
   {
-   "id": "102ef53d20d52193",
-   "title": "Author Correction: Molecular-docking electrolytes enable high-voltage lithium battery chemistries",
-   "summary": "Nature Chemistry, Published online: 24 November 2026; doi:10.1038/s41557-026-02328-x Author Correction: Molecular-docking electrolytes enable high-voltage lithium battery chemistries",
-   "url": "https://www.nature.com/articles/s41557-026-02328-x",
+   "id": "d2de5d00f43c3b7d",
+   "title": "Construction of benzochalcogenaboroles via single-atom editing of boracycles",
+   "summary": "Nature Chemistry, Published online: 24 November 2026; doi:10.1038/s41557-026-02301-8 Skeletal editing can be harnessed to unlock biological activity. Here the reversible interconversion of benzoboretene and a boron–carbon diradical—termed a diradical reservoir process—enables modular access to…",
+   "url": "https://www.nature.com/articles/s41557-026-02301-8",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
