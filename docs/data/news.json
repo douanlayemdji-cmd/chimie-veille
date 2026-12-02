@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:46:32.803Z",
+ "updated": "2026-12-02T16:03:30.381Z",
  "meta": {
   "bootstrapped": true
  },
@@ -43,7 +43,7 @@
    "scope": "francophone",
    "lang": "fr",
    "ok": true,
-   "count": 4
+   "count": 6
   },
   {
    "id": "cnrs",
@@ -63,6 +63,84 @@
   }
  ],
  "items": [
+  {
+   "id": "99eb7c69cec2ca0f",
+   "title": "Cracking the code: How eggshells balance protection and breakability",
+   "summary": "Which came first, the chicken or the egg? For materials scientist Ling Li, the riddle skips past the good part. The real head-scratcher, he says, is the vessel for the egg: sturdy enough to bear a brooding hen for weeks yet ready to yield the moment a chick starts pecking its way to freedom.",
+   "url": "https://phys.org/news/2026-12-code-eggshells-breakability.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-12-02T16:00:02.000Z",
+   "firstSeen": "2026-12-02T16:03:30.381Z"
+  },
+  {
+   "id": "eaeeef8b8a0499e5",
+   "title": "A cheaper, cleaner path to recycling stubborn nylon",
+   "summary": "Recycling plastic inside a laboratory is one thing. Recycling mountains of discarded clothing, tangled fishing nets and worn-out carpeting is another. Now, Northwestern University chemists have taken a major step toward bridging that gap.",
+   "url": "https://phys.org/news/2026-12-cheaper-cleaner-path-recycling-stubborn.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-12-02T15:00:01.000Z",
+   "firstSeen": "2026-12-02T16:03:30.381Z"
+  },
+  {
+   "id": "764071ff4b94d3b7",
+   "title": "Cyber Monday 2026 : ce smartphone Honor et sa batterie XXL chutent sous les 210 € chez AliExpress",
+   "summary": "Avec ses 7 700 mAh, son grand écran et sa recharge rapide, le HONOR 600 Smart 5G entend séduire ceux qui veulent avant tout un téléphone endurant. Grâce à un Cyber Monday qui n'en fini plus sur AliExpress, le smartphone est actuellement disponible sous le seuil des 210 €. Une bonne façon de...",
+   "url": "https://www.futura-sciences.com/conso/bons-plans/guides-smartphones-cyber-monday-2026-ce-smartphone-honor-batterie-xxl-chutent-sous-210-chez-aliexpress-12052/#xtor%3DRSS-8",
+   "sourceId": "futura",
+   "source": "Futura Sciences",
+   "short": "FS",
+   "scope": "francophone",
+   "lang": "fr",
+   "date": "2026-12-02T15:00:00.000Z",
+   "firstSeen": "2026-12-02T16:03:30.381Z"
+  },
+  {
+   "id": "21a74026b4e6591a",
+   "title": "Missing ions create micropores that help a crystal take up water quickly",
+   "summary": "A team led by Hiroshima University researchers has revealed that 25% of the silicotungstate anions (Keggin heteropolyanions) in crystals of the chemical compound ammonium silicotungstate are missing; the resulting vacancies are clustered in specific regions, creating micropores. To the researchers'…",
+   "url": "https://phys.org/news/2026-12-ions-micropores-crystal-quickly.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-12-02T14:38:51.000Z",
+   "firstSeen": "2026-12-02T16:03:30.381Z"
+  },
+  {
+   "id": "76a60370e9c32c6a",
+   "title": "Short X-ray pulses reveal how a protein shifts into a higher gear in real time",
+   "summary": "Each heartbeat requires proteins to rapidly move calcium within heart muscle cells. Researchers at Umeå University have now used an advanced X-ray technique to follow one such protein as it works in real time. This has enabled them to map how a small molecule makes the protein work even faster.",
+   "url": "https://phys.org/news/2026-12-short-ray-pulses-reveal-protein.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-12-02T14:20:02.000Z",
+   "firstSeen": "2026-12-02T16:03:30.381Z"
+  },
+  {
+   "id": "39d87d2bed706a0d",
+   "title": "Le Cyber Monday n'est pas terminé sur Aliexpress avec cette belle remise sur la trottinette électrique iScooter i10 Pro",
+   "summary": "La iScooter i10Pro est une trottinette électrique qui mise sur une batterie généreuse, de grandes roues et des suspensions pour rendre les déplacements urbains plus agréables. Si vous souhaitez vous équiper, rendez-vous sur AliExpress, où le Cyber Monday s’offre du temps additionnel pour...",
+   "url": "https://www.futura-sciences.com/conso/bons-plans/guides-velos-trottinettes-cyber-monday-nest-pas-termine-aliexpress-cette-belle-remise-trottinette-electrique-iscooter-i10-pro-12049/#xtor%3DRSS-8",
+   "sourceId": "futura",
+   "source": "Futura Sciences",
+   "short": "FS",
+   "scope": "francophone",
+   "lang": "fr",
+   "date": "2026-12-02T14:00:00.000Z",
+   "firstSeen": "2026-12-02T16:03:30.381Z"
+  },
   {
    "id": "261c279c3f367bdd",
    "title": "New way to coat metal could improve infrastructure, microchips and cancer treatments",
@@ -467,10 +545,10 @@
    "firstSeen": "2026-11-30T10:08:05.282Z"
   },
   {
-   "id": "6060b9dce80b8593",
-   "title": "Sustainable organofluorine challenges require teamwork",
-   "summary": "Nature Chemistry, Published online: 30 November 2026; doi:10.1038/s41557-026-02319-y Organofluorine molecules play critical roles in a wide range of applications, but there are concerns about the environmental harm that some cause. Shira Joudan, Christine Le and Cora Young describe their efforts to…",
-   "url": "https://www.nature.com/articles/s41557-026-02319-y",
+   "id": "8ba490e41fee5095",
+   "title": "Carbazole the hydrocarbon impostor",
+   "summary": "Nature Chemistry, Published online: 30 November 2026; doi:10.1038/s41557-026-02294-4 Weibin Xie and Ryosuke Matsubara trace carbazole’s journey from a hydrocarbon-like curiosity in nineteenth-century coal tar to a versatile platform for modern photochemistry.",
+   "url": "https://www.nature.com/articles/s41557-026-02294-4",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -480,10 +558,10 @@
    "firstSeen": "2026-11-30T17:54:35.557Z"
   },
   {
-   "id": "8ba490e41fee5095",
-   "title": "Carbazole the hydrocarbon impostor",
-   "summary": "Nature Chemistry, Published online: 30 November 2026; doi:10.1038/s41557-026-02294-4 Weibin Xie and Ryosuke Matsubara trace carbazole’s journey from a hydrocarbon-like curiosity in nineteenth-century coal tar to a versatile platform for modern photochemistry.",
-   "url": "https://www.nature.com/articles/s41557-026-02294-4",
+   "id": "6060b9dce80b8593",
+   "title": "Sustainable organofluorine challenges require teamwork",
+   "summary": "Nature Chemistry, Published online: 30 November 2026; doi:10.1038/s41557-026-02319-y Organofluorine molecules play critical roles in a wide range of applications, but there are concerns about the environmental harm that some cause. Shira Joudan, Christine Le and Cora Young describe their efforts to…",
+   "url": "https://www.nature.com/articles/s41557-026-02319-y",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -701,10 +779,10 @@
    "firstSeen": "2026-11-28T07:21:07.000Z"
   },
   {
-   "id": "18d45a37908c94ca",
-   "title": "Comprehensive synthesis of K48/K63 ubiquitin pentamers by graph-empowered automation",
-   "summary": "Nature Chemistry, Published online: 26 November 2026; doi:10.1038/s41557-026-02312-5 The combinatorial space of ubiquitin chains hampers their preparation and study. Now, synthetic and computational tools have been developed for comprehensive access to all 56 K48/K63-linked ubiquitin tetramers and…",
-   "url": "https://www.nature.com/articles/s41557-026-02312-5",
+   "id": "397bd47c60a66d32",
+   "title": "The power of O vacancies in electrocatalysis",
+   "summary": "Nature Chemistry, Published online: 26 November 2026; doi:10.1038/s41557-026-02316-1 Non-stoichiometric oxide materials are essential to chemistry, but controlling their synthesis towards a tuneable number of unpaired electrons trapped in the oxygen vacancies remains challenging. Now, a new…",
+   "url": "https://www.nature.com/articles/s41557-026-02316-1",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -727,10 +805,10 @@
    "firstSeen": "2026-11-28T07:21:07.000Z"
   },
   {
-   "id": "397bd47c60a66d32",
-   "title": "The power of O vacancies in electrocatalysis",
-   "summary": "Nature Chemistry, Published online: 26 November 2026; doi:10.1038/s41557-026-02316-1 Non-stoichiometric oxide materials are essential to chemistry, but controlling their synthesis towards a tuneable number of unpaired electrons trapped in the oxygen vacancies remains challenging. Now, a new…",
-   "url": "https://www.nature.com/articles/s41557-026-02316-1",
+   "id": "18d45a37908c94ca",
+   "title": "Comprehensive synthesis of K48/K63 ubiquitin pentamers by graph-empowered automation",
+   "summary": "Nature Chemistry, Published online: 26 November 2026; doi:10.1038/s41557-026-02312-5 The combinatorial space of ubiquitin chains hampers their preparation and study. Now, synthetic and computational tools have been developed for comprehensive access to all 56 K48/K63-linked ubiquitin tetramers and…",
+   "url": "https://www.nature.com/articles/s41557-026-02312-5",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -948,10 +1026,10 @@
    "firstSeen": "2026-11-28T07:21:07.000Z"
   },
   {
-   "id": "d2de5d00f43c3b7d",
-   "title": "Construction of benzochalcogenaboroles via single-atom editing of boracycles",
-   "summary": "Nature Chemistry, Published online: 24 November 2026; doi:10.1038/s41557-026-02301-8 Skeletal editing can be harnessed to unlock biological activity. Here the reversible interconversion of benzoboretene and a boron–carbon diradical—termed a diradical reservoir process—enables modular access to…",
-   "url": "https://www.nature.com/articles/s41557-026-02301-8",
+   "id": "102ef53d20d52193",
+   "title": "Author Correction: Molecular-docking electrolytes enable high-voltage lithium battery chemistries",
+   "summary": "Nature Chemistry, Published online: 24 November 2026; doi:10.1038/s41557-026-02328-x Author Correction: Molecular-docking electrolytes enable high-voltage lithium battery chemistries",
+   "url": "https://www.nature.com/articles/s41557-026-02328-x",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -961,10 +1039,10 @@
    "firstSeen": "2026-11-28T07:21:07.000Z"
   },
   {
-   "id": "102ef53d20d52193",
-   "title": "Author Correction: Molecular-docking electrolytes enable high-voltage lithium battery chemistries",
-   "summary": "Nature Chemistry, Published online: 24 November 2026; doi:10.1038/s41557-026-02328-x Author Correction: Molecular-docking electrolytes enable high-voltage lithium battery chemistries",
-   "url": "https://www.nature.com/articles/s41557-026-02328-x",
+   "id": "d2de5d00f43c3b7d",
+   "title": "Construction of benzochalcogenaboroles via single-atom editing of boracycles",
+   "summary": "Nature Chemistry, Published online: 24 November 2026; doi:10.1038/s41557-026-02301-8 Skeletal editing can be harnessed to unlock biological activity. Here the reversible interconversion of benzoboretene and a boron–carbon diradical—termed a diradical reservoir process—enables modular access to…",
+   "url": "https://www.nature.com/articles/s41557-026-02301-8",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
