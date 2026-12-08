@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:48:39.791Z",
+ "updated": "2026-12-08T18:47:16.972Z",
  "meta": {
   "bootstrapped": true
  },
@@ -63,6 +63,19 @@
   }
  ],
  "items": [
+  {
+   "id": "a812e0c89a909caa",
+   "title": "Nanoparticle carries a drug and also kills cancer cells in lab tests",
+   "summary": "Designing effective and targeted drug delivery systems is a major bottleneck in taking drugs forward to clinical trials. Nano metal-organic frameworks (nMOFs) are a type of drug delivery system with a large surface area and tunable porosity, which allows drugs of a specific size range to be…",
+   "url": "https://phys.org/news/2026-12-nanoparticle-drug-cancer-cells-lab.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-12-08T18:40:11.000Z",
+   "firstSeen": "2026-12-08T18:47:16.972Z"
+  },
   {
    "id": "6a60b8eb2f0bb858",
    "title": "Avec ses deux appareils photo de 50 mégapixels, ce realme 16 5G soigne vos photos et baisse de prix sur AliExpress",
@@ -298,10 +311,10 @@
    "firstSeen": "2026-12-07T10:04:05.526Z"
   },
   {
-   "id": "a238769db35347b2",
-   "title": "Discovery of electrophilic degraders that exploit S N Ar chemistry",
-   "summary": "Nature Chemistry, Published online: 07 December 2026; doi:10.1038/s41557-026-02278-4 Integrating targeted covalent inhibition and targeted protein degradation has shown promise in expanding the druggable proteome. Now, nucleophilic aromatic substitution has been shown to convert inhibitors into…",
-   "url": "https://www.nature.com/articles/s41557-026-02278-4",
+   "id": "ab919eeab215c4b9",
+   "title": "Photobiocatalytic three-component radical coupling enables asymmetric assembly of congested contiguous stereocentres",
+   "summary": "Nature Chemistry, Published online: 07 December 2026; doi:10.1038/s41557-026-02279-3 Trimolecular enzymatic reactions, especially those forming well-defined, congested stereocentres, are rare. Now, a diversity-generating three-component photobiocatalytic radical coupling has been shown to enable…",
+   "url": "https://www.nature.com/articles/s41557-026-02279-3",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -311,10 +324,10 @@
    "firstSeen": "2026-12-07T11:30:06.204Z"
   },
   {
-   "id": "ab919eeab215c4b9",
-   "title": "Photobiocatalytic three-component radical coupling enables asymmetric assembly of congested contiguous stereocentres",
-   "summary": "Nature Chemistry, Published online: 07 December 2026; doi:10.1038/s41557-026-02279-3 Trimolecular enzymatic reactions, especially those forming well-defined, congested stereocentres, are rare. Now, a diversity-generating three-component photobiocatalytic radical coupling has been shown to enable…",
-   "url": "https://www.nature.com/articles/s41557-026-02279-3",
+   "id": "a238769db35347b2",
+   "title": "Discovery of electrophilic degraders that exploit S N Ar chemistry",
+   "summary": "Nature Chemistry, Published online: 07 December 2026; doi:10.1038/s41557-026-02278-4 Integrating targeted covalent inhibition and targeted protein degradation has shown promise in expanding the druggable proteome. Now, nucleophilic aromatic substitution has been shown to convert inhibitors into…",
+   "url": "https://www.nature.com/articles/s41557-026-02278-4",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -1455,10 +1468,10 @@
    "firstSeen": "2026-11-30T10:08:05.282Z"
   },
   {
-   "id": "8ba490e41fee5095",
-   "title": "Carbazole the hydrocarbon impostor",
-   "summary": "Nature Chemistry, Published online: 30 November 2026; doi:10.1038/s41557-026-02294-4 Weibin Xie and Ryosuke Matsubara trace carbazole’s journey from a hydrocarbon-like curiosity in nineteenth-century coal tar to a versatile platform for modern photochemistry.",
-   "url": "https://www.nature.com/articles/s41557-026-02294-4",
+   "id": "6060b9dce80b8593",
+   "title": "Sustainable organofluorine challenges require teamwork",
+   "summary": "Nature Chemistry, Published online: 30 November 2026; doi:10.1038/s41557-026-02319-y Organofluorine molecules play critical roles in a wide range of applications, but there are concerns about the environmental harm that some cause. Shira Joudan, Christine Le and Cora Young describe their efforts to…",
+   "url": "https://www.nature.com/articles/s41557-026-02319-y",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -1468,10 +1481,10 @@
    "firstSeen": "2026-11-30T17:54:35.557Z"
   },
   {
-   "id": "6060b9dce80b8593",
-   "title": "Sustainable organofluorine challenges require teamwork",
-   "summary": "Nature Chemistry, Published online: 30 November 2026; doi:10.1038/s41557-026-02319-y Organofluorine molecules play critical roles in a wide range of applications, but there are concerns about the environmental harm that some cause. Shira Joudan, Christine Le and Cora Young describe their efforts to…",
-   "url": "https://www.nature.com/articles/s41557-026-02319-y",
+   "id": "8ba490e41fee5095",
+   "title": "Carbazole the hydrocarbon impostor",
+   "summary": "Nature Chemistry, Published online: 30 November 2026; doi:10.1038/s41557-026-02294-4 Weibin Xie and Ryosuke Matsubara trace carbazole’s journey from a hydrocarbon-like curiosity in nineteenth-century coal tar to a versatile platform for modern photochemistry.",
+   "url": "https://www.nature.com/articles/s41557-026-02294-4",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -1689,10 +1702,10 @@
    "firstSeen": "2026-11-28T07:21:07.000Z"
   },
   {
-   "id": "397bd47c60a66d32",
-   "title": "The power of O vacancies in electrocatalysis",
-   "summary": "Nature Chemistry, Published online: 26 November 2026; doi:10.1038/s41557-026-02316-1 Non-stoichiometric oxide materials are essential to chemistry, but controlling their synthesis towards a tuneable number of unpaired electrons trapped in the oxygen vacancies remains challenging. Now, a new…",
-   "url": "https://www.nature.com/articles/s41557-026-02316-1",
+   "id": "18d45a37908c94ca",
+   "title": "Comprehensive synthesis of K48/K63 ubiquitin pentamers by graph-empowered automation",
+   "summary": "Nature Chemistry, Published online: 26 November 2026; doi:10.1038/s41557-026-02312-5 The combinatorial space of ubiquitin chains hampers their preparation and study. Now, synthetic and computational tools have been developed for comprehensive access to all 56 K48/K63-linked ubiquitin tetramers and…",
+   "url": "https://www.nature.com/articles/s41557-026-02312-5",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -1715,10 +1728,10 @@
    "firstSeen": "2026-11-28T07:21:07.000Z"
   },
   {
-   "id": "18d45a37908c94ca",
-   "title": "Comprehensive synthesis of K48/K63 ubiquitin pentamers by graph-empowered automation",
-   "summary": "Nature Chemistry, Published online: 26 November 2026; doi:10.1038/s41557-026-02312-5 The combinatorial space of ubiquitin chains hampers their preparation and study. Now, synthetic and computational tools have been developed for comprehensive access to all 56 K48/K63-linked ubiquitin tetramers and…",
-   "url": "https://www.nature.com/articles/s41557-026-02312-5",
+   "id": "397bd47c60a66d32",
+   "title": "The power of O vacancies in electrocatalysis",
+   "summary": "Nature Chemistry, Published online: 26 November 2026; doi:10.1038/s41557-026-02316-1 Non-stoichiometric oxide materials are essential to chemistry, but controlling their synthesis towards a tuneable number of unpaired electrons trapped in the oxygen vacancies remains challenging. Now, a new…",
+   "url": "https://www.nature.com/articles/s41557-026-02316-1",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -1936,10 +1949,10 @@
    "firstSeen": "2026-11-28T07:21:07.000Z"
   },
   {
-   "id": "102ef53d20d52193",
-   "title": "Author Correction: Molecular-docking electrolytes enable high-voltage lithium battery chemistries",
-   "summary": "Nature Chemistry, Published online: 24 November 2026; doi:10.1038/s41557-026-02328-x Author Correction: Molecular-docking electrolytes enable high-voltage lithium battery chemistries",
-   "url": "https://www.nature.com/articles/s41557-026-02328-x",
+   "id": "d2de5d00f43c3b7d",
+   "title": "Construction of benzochalcogenaboroles via single-atom editing of boracycles",
+   "summary": "Nature Chemistry, Published online: 24 November 2026; doi:10.1038/s41557-026-02301-8 Skeletal editing can be harnessed to unlock biological activity. Here the reversible interconversion of benzoboretene and a boron–carbon diradical—termed a diradical reservoir process—enables modular access to…",
+   "url": "https://www.nature.com/articles/s41557-026-02301-8",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -1949,10 +1962,10 @@
    "firstSeen": "2026-11-28T07:21:07.000Z"
   },
   {
-   "id": "d2de5d00f43c3b7d",
-   "title": "Construction of benzochalcogenaboroles via single-atom editing of boracycles",
-   "summary": "Nature Chemistry, Published online: 24 November 2026; doi:10.1038/s41557-026-02301-8 Skeletal editing can be harnessed to unlock biological activity. Here the reversible interconversion of benzoboretene and a boron–carbon diradical—termed a diradical reservoir process—enables modular access to…",
-   "url": "https://www.nature.com/articles/s41557-026-02301-8",
+   "id": "102ef53d20d52193",
+   "title": "Author Correction: Molecular-docking electrolytes enable high-voltage lithium battery chemistries",
+   "summary": "Nature Chemistry, Published online: 24 November 2026; doi:10.1038/s41557-026-02328-x Author Correction: Molecular-docking electrolytes enable high-voltage lithium battery chemistries",
+   "url": "https://www.nature.com/articles/s41557-026-02328-x",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
