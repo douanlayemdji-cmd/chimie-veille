@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:41:50.915Z",
+ "updated": "2026-12-28T21:17:46.664Z",
  "meta": {
   "bootstrapped": true
  },
@@ -44,7 +44,7 @@
    "scope": "francophone",
    "lang": "fr",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "cnrs",
@@ -64,6 +64,123 @@
   }
  ],
  "items": [
+  {
+   "id": "262a61d1b9c3a627",
+   "title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
+   "summary": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through successive absorption of infrared (IR) photons, molecules can be excited stepwise into…",
+   "url": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-12-28T21:00:01.000Z",
+   "firstSeen": "2026-12-28T21:17:46.664Z"
+  },
+  {
+   "id": "15f1e352f7eb574e",
+   "title": "Researchers uncover host–guest structures in the amorphous regions of a polymer",
+   "summary": "Understanding how molecules enter and occupy spaces within disordered materials is important for investigating their internal structures. Researchers at Keio University and Kanazawa University have found that when solvent molecules enter the amorphous regions of a polymer, a distinctive X-ray…",
+   "url": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-12-28T20:00:01.000Z",
+   "firstSeen": "2026-12-28T21:17:46.664Z"
+  },
+  {
+   "id": "4c7b108af73a1450",
+   "title": "Scientists build a nickel-based Prussian blue analog once thought impossible",
+   "summary": "A research team led by Kyushu University has synthesized the first Prussian blue analog (PBA) whose three-dimensional framework has nickel ions at every metal site, a structure long thought to be impossible. In lab tests, the sodium-containing sample let protons, or positively charged hydrogen…",
+   "url": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-12-28T19:30:01.000Z",
+   "firstSeen": "2026-12-28T21:17:46.664Z"
+  },
+  {
+   "id": "ec166945e067dd64",
+   "title": "New bioink balances printing stability and cellular dynamics",
+   "summary": "Extrusion bioprinting offers a promising approach to constructing tissue-like structures by depositing living cells within hydrogel-based bioinks. However, a major challenge is that bioinks must be mechanically stable enough to maintain printed shapes while remaining dynamic at the molecular level…",
+   "url": "https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-12-28T19:20:01.000Z",
+   "firstSeen": "2026-12-28T21:17:46.664Z"
+  },
+  {
+   "id": "955bdcce9e8a9500",
+   "title": "Color by numbers: A simple formula predicts how dyes absorb light",
+   "summary": "From the green of leaves to the red of blood, color is everywhere in nature. Yet designing new dyes with exactly the right color still relies heavily on trial and error. Now, a researcher from Japan has developed a simple formula that predicts how a family of dyes absorbs light, which could make…",
+   "url": "https://phys.org/news/2026-12-simple-formula-dyes-absorb.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-12-28T18:40:03.000Z",
+   "firstSeen": "2026-12-28T21:17:46.664Z"
+  },
+  {
+   "id": "216820b9c5e54e3c",
+   "title": "A complete tRNA modification atlas reveals stress responses in yeast mitochondria",
+   "summary": "A team led by project researcher Xiao Yao and Professor Tsutomu Suzuki at the University of Tokyo has revealed a complete map of chemical modifications in the mitochondrial transfer RNAs (tRNAs) of budding yeast. The study, published in Nature Communications, shows that these modifications change…",
+   "url": "https://phys.org/news/2026-12-trna-modification-atlas-reveals-stress.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-12-28T18:20:04.000Z",
+   "firstSeen": "2026-12-28T21:17:46.664Z"
+  },
+  {
+   "id": "b60ef01555e75952",
+   "title": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
+   "summary": "A Chapman University researcher is helping advance our understanding of the chemistry of the universe after using observations from NASA's James Webb Space Telescope (JWST) to identify evidence of a class of carbon-based molecules not previously detected in space at infrared wavelengths.",
+   "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-12-28T18:00:06.000Z",
+   "firstSeen": "2026-12-28T21:17:46.664Z"
+  },
+  {
+   "id": "bebabc89f7b56ca5",
+   "title": "Membrane-insertable peptide: A tool for manipulating plasma membrane lipid asymmetry",
+   "summary": "The eukaryotic cell membrane is not a simple, uniform double-layered structure enclosing the cell's contents. Instead, it is a highly dynamic, asymmetric structure characterized by the distinct molecular composition of its inner and outer layers. The outer layer is rich in phosphatidylcholine (PC)…",
+   "url": "https://phys.org/news/2026-12-membrane-insertable-peptide-tool-plasma.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-12-28T17:20:03.000Z",
+   "firstSeen": "2026-12-28T21:17:46.664Z"
+  },
+  {
+   "id": "b74304c5633111a1",
+   "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
+   "summary": "A research team led by Associate Professor Yan Nana and Professors Guo Peng and Liu Zhongmin from the Dalian Institute of Chemical Physics (DICP) of the Chinese Academy of Sciences (CAS) has developed a gas adsorption crystallography method through three-dimensional electron diffraction (3D ED)…",
+   "url": "https://phys.org/news/2026-12-dimensional-electron-diffraction-reveals-gas.html",
+   "sourceId": "physorg",
+   "source": "Phys.org · Chimie",
+   "short": "PO",
+   "scope": "monde",
+   "lang": "en",
+   "date": "2026-12-28T16:40:01.000Z",
+   "firstSeen": "2026-12-28T21:17:46.664Z"
+  },
   {
    "id": "1d651f6373a090c0",
    "title": "Vaccin sur mesure, tumeur qui disparaît sans chirurgie… Les progrès réalisés en 2026 pourraient marquer un tournant dans notre manière de combattre le cancer",
@@ -559,10 +676,10 @@
    "firstSeen": "2026-12-22T00:38:48.360Z"
   },
   {
-   "id": "c49286e2ba7f9ab9",
-   "title": "A multiple-resonance-effect-inspired strategy to enhance the brightness of near-infrared fluorophores",
-   "summary": "Nature Chemistry, Published online: 22 December 2026; doi:10.1038/s41557-026-02289-1 Near-infrared fluorescent dyes are valuable imaging tools because of their compatibility with biological systems, but these dyes have lower brightness than visible-wavelength dyes. Now a strategy has been developed…",
-   "url": "https://www.nature.com/articles/s41557-026-02289-1",
+   "id": "d61267d07c386e84",
+   "title": "Boosting near-infrared emission by strategic donor placement",
+   "summary": "Nature Chemistry, Published online: 22 December 2026; doi:10.1038/s41557-026-02309-0 Near-infrared fluorophores readily lose excited-state energy through molecular vibrations, limiting their brightness. Now, design principles inspired by the ‘multiple resonance effect’ have been used to carefully…",
+   "url": "https://www.nature.com/articles/s41557-026-02309-0",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -572,10 +689,10 @@
    "firstSeen": "2026-12-22T13:30:25.064Z"
   },
   {
-   "id": "d61267d07c386e84",
-   "title": "Boosting near-infrared emission by strategic donor placement",
-   "summary": "Nature Chemistry, Published online: 22 December 2026; doi:10.1038/s41557-026-02309-0 Near-infrared fluorophores readily lose excited-state energy through molecular vibrations, limiting their brightness. Now, design principles inspired by the ‘multiple resonance effect’ have been used to carefully…",
-   "url": "https://www.nature.com/articles/s41557-026-02309-0",
+   "id": "c49286e2ba7f9ab9",
+   "title": "A multiple-resonance-effect-inspired strategy to enhance the brightness of near-infrared fluorophores",
+   "summary": "Nature Chemistry, Published online: 22 December 2026; doi:10.1038/s41557-026-02289-1 Near-infrared fluorescent dyes are valuable imaging tools because of their compatibility with biological systems, but these dyes have lower brightness than visible-wavelength dyes. Now a strategy has been developed…",
+   "url": "https://www.nature.com/articles/s41557-026-02289-1",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -1417,10 +1534,10 @@
    "firstSeen": "2026-12-16T02:33:46.521Z"
   },
   {
-   "id": "73701047188fac0e",
-   "title": "Access to alkylthianthrenium salts for challenging O -, N - and C - alkylation",
-   "summary": "Nature Chemistry, Published online: 16 December 2026; doi:10.1038/s41557-026-02323-2 Alkylthianthrenium salts offer opportunities to address challenging alkylation reactions but remain difficult to prepare. Now, structurally diverse alkylthianthrenium salts can be accessed from abundant carboxylic…",
-   "url": "https://www.nature.com/articles/s41557-026-02323-2",
+   "id": "715a48d977b083eb",
+   "title": "Desymmetrization of N -heterocycles enabled by N -oxoammoniums",
+   "summary": "Nature Chemistry, Published online: 16 December 2026; doi:10.1038/s41557-026-02305-4 Chiral N-heterocyles are key structural motifs in many drugs and bioactive compounds. Now, readily available meso or prochiral N-heterocycles can be transformed at scale into enantioenriched lactams through…",
+   "url": "https://www.nature.com/articles/s41557-026-02305-4",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -1443,10 +1560,10 @@
    "firstSeen": "2026-12-16T11:33:57.356Z"
   },
   {
-   "id": "715a48d977b083eb",
-   "title": "Desymmetrization of N -heterocycles enabled by N -oxoammoniums",
-   "summary": "Nature Chemistry, Published online: 16 December 2026; doi:10.1038/s41557-026-02305-4 Chiral N-heterocyles are key structural motifs in many drugs and bioactive compounds. Now, readily available meso or prochiral N-heterocycles can be transformed at scale into enantioenriched lactams through…",
-   "url": "https://www.nature.com/articles/s41557-026-02305-4",
+   "id": "73701047188fac0e",
+   "title": "Access to alkylthianthrenium salts for challenging O -, N - and C - alkylation",
+   "summary": "Nature Chemistry, Published online: 16 December 2026; doi:10.1038/s41557-026-02323-2 Alkylthianthrenium salts offer opportunities to address challenging alkylation reactions but remain difficult to prepare. Now, structurally diverse alkylthianthrenium salts can be accessed from abundant carboxylic…",
+   "url": "https://www.nature.com/articles/s41557-026-02323-2",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -2041,10 +2158,10 @@
    "firstSeen": "2026-12-11T05:07:07.393Z"
   },
   {
-   "id": "2aeb630e5d974f92",
-   "title": "Antibody-free, ultra-low-input profiling of lysine lactylation and diverse acyl-proteomes",
-   "summary": "Nature Chemistry, Published online: 11 December 2026; doi:10.1038/s41557-026-02299-z Antibody-free targeted acyl-proteome mapping requires large spectral libraries conventionally dependent on expensive peptide synthesis. Now, a framework has been developed that bypasses this limitation using…",
-   "url": "https://www.nature.com/articles/s41557-026-02299-z",
+   "id": "e0f44a03a178e926",
+   "title": "Stereoselective radical polymerization mediated by organocobalt complexes",
+   "summary": "Nature Chemistry, Published online: 11 December 2026; doi:10.1038/s41557-026-02295-3 Controlling polymer tacticity through radical polymerization remains a longstanding challenge. Now, a general strategy for stereocontrolled radical polymerization using amidoporphyrin-supported cobalt complexes is…",
+   "url": "https://www.nature.com/articles/s41557-026-02295-3",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -2054,10 +2171,10 @@
    "firstSeen": "2026-12-11T11:04:40.566Z"
   },
   {
-   "id": "e0f44a03a178e926",
-   "title": "Stereoselective radical polymerization mediated by organocobalt complexes",
-   "summary": "Nature Chemistry, Published online: 11 December 2026; doi:10.1038/s41557-026-02295-3 Controlling polymer tacticity through radical polymerization remains a longstanding challenge. Now, a general strategy for stereocontrolled radical polymerization using amidoporphyrin-supported cobalt complexes is…",
-   "url": "https://www.nature.com/articles/s41557-026-02295-3",
+   "id": "2aeb630e5d974f92",
+   "title": "Antibody-free, ultra-low-input profiling of lysine lactylation and diverse acyl-proteomes",
+   "summary": "Nature Chemistry, Published online: 11 December 2026; doi:10.1038/s41557-026-02299-z Antibody-free targeted acyl-proteome mapping requires large spectral libraries conventionally dependent on expensive peptide synthesis. Now, a framework has been developed that bypasses this limitation using…",
+   "url": "https://www.nature.com/articles/s41557-026-02299-z",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -2782,10 +2899,10 @@
    "firstSeen": "2026-12-07T10:04:05.526Z"
   },
   {
-   "id": "a238769db35347b2",
-   "title": "Discovery of electrophilic degraders that exploit S N Ar chemistry",
-   "summary": "Nature Chemistry, Published online: 07 December 2026; doi:10.1038/s41557-026-02278-4 Integrating targeted covalent inhibition and targeted protein degradation has shown promise in expanding the druggable proteome. Now, nucleophilic aromatic substitution has been shown to convert inhibitors into…",
-   "url": "https://www.nature.com/articles/s41557-026-02278-4",
+   "id": "ab919eeab215c4b9",
+   "title": "Photobiocatalytic three-component radical coupling enables asymmetric assembly of congested contiguous stereocentres",
+   "summary": "Nature Chemistry, Published online: 07 December 2026; doi:10.1038/s41557-026-02279-3 Trimolecular enzymatic reactions, especially those forming well-defined, congested stereocentres, are rare. Now, a diversity-generating three-component photobiocatalytic radical coupling has been shown to enable…",
+   "url": "https://www.nature.com/articles/s41557-026-02279-3",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -2795,10 +2912,10 @@
    "firstSeen": "2026-12-07T11:30:06.204Z"
   },
   {
-   "id": "ab919eeab215c4b9",
-   "title": "Photobiocatalytic three-component radical coupling enables asymmetric assembly of congested contiguous stereocentres",
-   "summary": "Nature Chemistry, Published online: 07 December 2026; doi:10.1038/s41557-026-02279-3 Trimolecular enzymatic reactions, especially those forming well-defined, congested stereocentres, are rare. Now, a diversity-generating three-component photobiocatalytic radical coupling has been shown to enable…",
-   "url": "https://www.nature.com/articles/s41557-026-02279-3",
+   "id": "a238769db35347b2",
+   "title": "Discovery of electrophilic degraders that exploit S N Ar chemistry",
+   "summary": "Nature Chemistry, Published online: 07 December 2026; doi:10.1038/s41557-026-02278-4 Integrating targeted covalent inhibition and targeted protein degradation has shown promise in expanding the druggable proteome. Now, nucleophilic aromatic substitution has been shown to convert inhibitors into…",
+   "url": "https://www.nature.com/articles/s41557-026-02278-4",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -3939,10 +4056,10 @@
    "firstSeen": "2026-11-30T10:08:05.282Z"
   },
   {
-   "id": "8ba490e41fee5095",
-   "title": "Carbazole the hydrocarbon impostor",
-   "summary": "Nature Chemistry, Published online: 30 November 2026; doi:10.1038/s41557-026-02294-4 Weibin Xie and Ryosuke Matsubara trace carbazole’s journey from a hydrocarbon-like curiosity in nineteenth-century coal tar to a versatile platform for modern photochemistry.",
-   "url": "https://www.nature.com/articles/s41557-026-02294-4",
+   "id": "6060b9dce80b8593",
+   "title": "Sustainable organofluorine challenges require teamwork",
+   "summary": "Nature Chemistry, Published online: 30 November 2026; doi:10.1038/s41557-026-02319-y Organofluorine molecules play critical roles in a wide range of applications, but there are concerns about the environmental harm that some cause. Shira Joudan, Christine Le and Cora Young describe their efforts to…",
+   "url": "https://www.nature.com/articles/s41557-026-02319-y",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -3952,10 +4069,10 @@
    "firstSeen": "2026-11-30T17:54:35.557Z"
   },
   {
-   "id": "6060b9dce80b8593",
-   "title": "Sustainable organofluorine challenges require teamwork",
-   "summary": "Nature Chemistry, Published online: 30 November 2026; doi:10.1038/s41557-026-02319-y Organofluorine molecules play critical roles in a wide range of applications, but there are concerns about the environmental harm that some cause. Shira Joudan, Christine Le and Cora Young describe their efforts to…",
-   "url": "https://www.nature.com/articles/s41557-026-02319-y",
+   "id": "8ba490e41fee5095",
+   "title": "Carbazole the hydrocarbon impostor",
+   "summary": "Nature Chemistry, Published online: 30 November 2026; doi:10.1038/s41557-026-02294-4 Weibin Xie and Ryosuke Matsubara trace carbazole’s journey from a hydrocarbon-like curiosity in nineteenth-century coal tar to a versatile platform for modern photochemistry.",
+   "url": "https://www.nature.com/articles/s41557-026-02294-4",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -4173,10 +4290,10 @@
    "firstSeen": "2026-11-28T07:21:07.000Z"
   },
   {
-   "id": "397bd47c60a66d32",
-   "title": "The power of O vacancies in electrocatalysis",
-   "summary": "Nature Chemistry, Published online: 26 November 2026; doi:10.1038/s41557-026-02316-1 Non-stoichiometric oxide materials are essential to chemistry, but controlling their synthesis towards a tuneable number of unpaired electrons trapped in the oxygen vacancies remains challenging. Now, a new…",
-   "url": "https://www.nature.com/articles/s41557-026-02316-1",
+   "id": "18d45a37908c94ca",
+   "title": "Comprehensive synthesis of K48/K63 ubiquitin pentamers by graph-empowered automation",
+   "summary": "Nature Chemistry, Published online: 26 November 2026; doi:10.1038/s41557-026-02312-5 The combinatorial space of ubiquitin chains hampers their preparation and study. Now, synthetic and computational tools have been developed for comprehensive access to all 56 K48/K63-linked ubiquitin tetramers and…",
+   "url": "https://www.nature.com/articles/s41557-026-02312-5",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -4199,10 +4316,10 @@
    "firstSeen": "2026-11-28T07:21:07.000Z"
   },
   {
-   "id": "18d45a37908c94ca",
-   "title": "Comprehensive synthesis of K48/K63 ubiquitin pentamers by graph-empowered automation",
-   "summary": "Nature Chemistry, Published online: 26 November 2026; doi:10.1038/s41557-026-02312-5 The combinatorial space of ubiquitin chains hampers their preparation and study. Now, synthetic and computational tools have been developed for comprehensive access to all 56 K48/K63-linked ubiquitin tetramers and…",
-   "url": "https://www.nature.com/articles/s41557-026-02312-5",
+   "id": "397bd47c60a66d32",
+   "title": "The power of O vacancies in electrocatalysis",
+   "summary": "Nature Chemistry, Published online: 26 November 2026; doi:10.1038/s41557-026-02316-1 Non-stoichiometric oxide materials are essential to chemistry, but controlling their synthesis towards a tuneable number of unpaired electrons trapped in the oxygen vacancies remains challenging. Now, a new…",
+   "url": "https://www.nature.com/articles/s41557-026-02316-1",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -4420,10 +4537,10 @@
    "firstSeen": "2026-11-28T07:21:07.000Z"
   },
   {
-   "id": "102ef53d20d52193",
-   "title": "Author Correction: Molecular-docking electrolytes enable high-voltage lithium battery chemistries",
-   "summary": "Nature Chemistry, Published online: 24 November 2026; doi:10.1038/s41557-026-02328-x Author Correction: Molecular-docking electrolytes enable high-voltage lithium battery chemistries",
-   "url": "https://www.nature.com/articles/s41557-026-02328-x",
+   "id": "d2de5d00f43c3b7d",
+   "title": "Construction of benzochalcogenaboroles via single-atom editing of boracycles",
+   "summary": "Nature Chemistry, Published online: 24 November 2026; doi:10.1038/s41557-026-02301-8 Skeletal editing can be harnessed to unlock biological activity. Here the reversible interconversion of benzoboretene and a boron–carbon diradical—termed a diradical reservoir process—enables modular access to…",
+   "url": "https://www.nature.com/articles/s41557-026-02301-8",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
@@ -4433,10 +4550,10 @@
    "firstSeen": "2026-11-28T07:21:07.000Z"
   },
   {
-   "id": "d2de5d00f43c3b7d",
-   "title": "Construction of benzochalcogenaboroles via single-atom editing of boracycles",
-   "summary": "Nature Chemistry, Published online: 24 November 2026; doi:10.1038/s41557-026-02301-8 Skeletal editing can be harnessed to unlock biological activity. Here the reversible interconversion of benzoboretene and a boron–carbon diradical—termed a diradical reservoir process—enables modular access to…",
-   "url": "https://www.nature.com/articles/s41557-026-02301-8",
+   "id": "102ef53d20d52193",
+   "title": "Author Correction: Molecular-docking electrolytes enable high-voltage lithium battery chemistries",
+   "summary": "Nature Chemistry, Published online: 24 November 2026; doi:10.1038/s41557-026-02328-x Author Correction: Molecular-docking electrolytes enable high-voltage lithium battery chemistries",
+   "url": "https://www.nature.com/articles/s41557-026-02328-x",
    "sourceId": "natchem",
    "source": "Nature Chemistry",
    "short": "NC",
